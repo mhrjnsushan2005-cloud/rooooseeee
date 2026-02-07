@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Rose Day My Love 🌹</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      overflow: hidden;
+      text-align: center;
+      color: #fff;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 2.2em;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .photo {
+      margin: 25px auto;
+      width: 260px;
+      height: 360px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 6px solid #ff4d6d;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      background: white;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .message {
+      font-size: 1.2em;
+      padding: 0 20px;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    .rose {
+      position: absolute;
+      top: -50px;
+      font-size: 24px;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌹 Happy Rose Day, My Love 🌹</h1>
+
+  <div class="photo">
+    <img src="photo.jpg" alt="Our Love">
+  </div>
+
+  <div class="message">
+    You are my today, my tomorrow, and my forever ❤️  
+    Every rose reminds me of you 🌹
+  </div>
+
+  <!-- Love Music -->
+  <audio autoplay loop>
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Falling Roses -->
+  <script>
+    for (let i = 0; i < 30; i++) {
+      let rose = document.createElement("div");
+      rose.className = "rose";
+      rose.innerHTML = "🌹";
+      rose.style.left = Math.random() * 100 + "vw";
+      rose.style.animationDuration = (3 + Math.random() * 5) + "s";
+      document.body.appendChild(rose);
+    }
+  </script>
+
+</body>
+</html>
